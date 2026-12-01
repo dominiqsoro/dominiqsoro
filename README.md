@@ -37,12 +37,12 @@ Mon travail ne se limite pas à écrire du code. Je m'intéresse au produit dans
 
 ## Projets sélectionnés
 
-Je mets ici en avant les produits qui illustrent le mieux mon travail de conception et de développement : des applications pensées autour d'un besoin concret, avec une attention portée aux parcours utilisateurs, à la logique métier et à la mise en production.
+Je privilégie ici les produits qui illustrent le mieux mon travail de conception et de développement : des applications construites autour de besoins métiers réels, avec une attention portée aux parcours utilisateurs, à la logique métier, à l'architecture et à la mise en production.
 
 ### 01 — MyStoreo
 **Gestion d'activité pour vendeurs de téléphones**
 
-PWA destinée aux commerçants, pour centraliser les achats, ventes, stocks, échanges de téléphones, dépenses, dettes clients et suivi de caisse. Le produit est conçu pour rester utilisable même lorsque la connexion est limitée, avec une logique offline-first et une gestion locale des données.
+PWA destinée aux commerçants, pour centraliser les achats, ventes, stocks, échanges de téléphones, dépenses, dettes clients et suivi de caisse. Le produit est conçu pour rester utilisable lorsque la connexion est limitée, avec une logique offline-first, une gestion locale des données et une synchronisation adaptée.
 
 **PWA** · **Offline-first** · **Gestion de stock** · **Logique métier** · **Sécurisation des licences** · **Tests**
 
@@ -54,16 +54,22 @@ Plateforme de recharge mobile instantanée structurée autour d'un frontend Next
 **Next.js** · **Laravel 12** · **API REST** · **Paystack** · **Reloadly** · **Docker**
 
 ### 03 — Valix
-**Projet produit — conception et développement**
+**SaaS de gestion des opérations de livraison**
 
-Projet sélectionné parmi mes réalisations produit. Je le présente ici comme un projet applicatif, sans détailler de fonctionnalités ou de technologies qui ne seraient pas représentatives de sa version finale.
+Solution destinée aux sociétés de livraison pour piloter le cycle complet d'un colis : enregistrement depuis une vendeuse, affectation à un livreur, suivi des statuts de livraison, encaissement et reversement des montants dus. Le produit comprend des espaces adaptés aux responsables, agents, équipes et livreurs, ainsi que des tableaux de bord, des rapports et un module financier.
+
+L'architecture prévoit une séparation des données par société (multi-tenant), une gestion des rôles et permissions, les abonnements et paiements, ainsi que des mécanismes de travail hors ligne et de synchronisation.
+
+**React** · **TypeScript** · **Vite** · **Tailwind CSS** · **Laravel 12** · **Sanctum** · **Paystack** · **Docker**
 
 ### 04 — Wacero
-**Projet mobile — Flutter**
+**SaaS de gestion pour centres de lavage automobile**
 
-Projet d'application mobile développé avec Flutter, qui témoigne de mon travail sur les interfaces et les expériences mobiles.
+Plateforme conçue pour digitaliser les opérations d'un centre de lavage : enregistrement des lavages, gestion des services et tarifs, caisse, suivi des revenus, équipe et commissions des laveurs. Elle prend en charge plusieurs centres au sein d'une même organisation, avec des espaces et des droits adaptés aux propriétaires, managers et laveurs.
 
-**Flutter** · **Dart**
+Le projet comprend également un module Wacero Vision autour des caméras : détection des entrées de véhicules, remontée d'événements, suivi de l'état des appareils et file de validation par l'équipe avant création d'un lavage. La saisie manuelle reste disponible.
+
+**React** · **TypeScript** · **Vite** · **Tailwind CSS** · **Laravel 11** · **MySQL** · **Sanctum** · **Docker** · **Intégration caméra**
 
 ### Autres réalisations
 - **HubCi** — premier projet réalisé après ma formation, autour de l'accès à l'information et aux services citoyens.
