@@ -51,7 +51,7 @@ PWA destinée aux commerçants, pour centraliser les achats, ventes, stocks, éc
 
 Plateforme de recharge mobile instantanée structurée autour d'un frontend Next.js et d'une API Laravel. Le projet intègre des services de paiement et d'approvisionnement en recharge, ainsi qu'un espace d'administration.
 
-**Next.js** · **Laravel 12** · **API REST** · **Paystack** · **Reloadly** · **Docker**
+**Next.js** · **Laravel 12** · **API REST** · **Paystack** · **Docker**
 
 ### 03 — Valix
 **SaaS de gestion des opérations de livraison**
