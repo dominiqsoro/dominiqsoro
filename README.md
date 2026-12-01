@@ -37,49 +37,39 @@ Mon travail ne se limite pas à écrire du code. Je m'intéresse au produit dans
 
 ## Projets sélectionnés
 
-Une sélection de réalisations et de produits représentatifs des problématiques sur lesquelles je travaille. Les descriptions mettent l'accent sur le besoin, la solution et les compétences mobilisées — sans redirection vers les dépôts de code.
+Je mets ici en avant les produits qui illustrent le mieux mon travail de conception et de développement : des applications pensées autour d'un besoin concret, avec une attention portée aux parcours utilisateurs, à la logique métier et à la mise en production.
 
 ### 01 — MyStoreo
-**Outil de gestion d'activité pour vendeurs de téléphones**
+**Gestion d'activité pour vendeurs de téléphones**
 
-Application orientée terrain pour aider les commerçants à suivre leurs ventes, leur stock, les échanges de téléphones, les dépenses et les marges. Le produit est pensé pour une utilisation simple, avec une attention particulière à la continuité de travail lorsque la connexion est limitée.
+PWA destinée aux commerçants, pour centraliser les achats, ventes, stocks, échanges de téléphones, dépenses, dettes clients et suivi de caisse. Le produit est conçu pour rester utilisable même lorsque la connexion est limitée, avec une logique offline-first et une gestion locale des données.
 
-**Product design** · **PWA** · **Offline-first** · **Gestion de stock** · **Workflow métier**
+**PWA** · **Offline-first** · **Gestion de stock** · **Logique métier** · **Sécurisation des licences** · **Tests**
 
-### 02 — HubCi
-**Accès à l'information et aux services utiles aux citoyens**
+### 02 — Recharga / Ma Recharge
+**Plateforme de recharge mobile pour la Côte d'Ivoire**
 
-Application web conçue pour faciliter l'accès à l'information citoyenne en Côte d'Ivoire. Le projet mobilise la structuration de contenus, la conception d'une interface accessible et le développement d'une expérience web moderne.
+Plateforme de recharge mobile instantanée structurée autour d'un frontend Next.js et d'une API Laravel. Le projet intègre des services de paiement et d'approvisionnement en recharge, ainsi qu'un espace d'administration.
 
-**React** · **TypeScript** · **Tailwind CSS** · **Vite** · **UI**
+**Next.js** · **Laravel 12** · **API REST** · **Paystack** · **Reloadly** · **Docker**
 
-### 03 — Loca
-**Visibilité numérique pour les activités et commerces**
+### 03 — Valix
+**Projet produit — conception et développement**
 
-Solution pensée pour aider une activité à gagner en visibilité et à présenter ses informations simplement. Le travail porte sur la mise en valeur de l'offre, la clarté de l'interface et une expérience rapide à prendre en main.
+Projet sélectionné parmi mes réalisations produit. Je le présente ici comme un projet applicatif, sans détailler de fonctionnalités ou de technologies qui ne seraient pas représentatives de sa version finale.
 
-**React** · **TypeScript** · **Tailwind CSS** · **Vite** · **Product thinking**
+### 04 — Wacero
+**Projet mobile — Flutter**
 
-### 04 — Easytransfert
-**Site web vitrine pour un service de transfert**
+Projet d'application mobile développé avec Flutter, qui témoigne de mon travail sur les interfaces et les expériences mobiles.
 
-Conception et développement d'un site vitrine destiné à présenter clairement un service, ses informations essentielles et son positionnement. Une réalisation orientée communication digitale, responsive design et structuration de contenu.
+**Flutter** · **Dart**
 
-**HTML** · **CSS** · **JavaScript** · **Bootstrap**
-
-### 05 — MEES-CI
-**Présence web pour une entreprise d'équipements industriels**
-
-Site vitrine développé pour présenter une entreprise et son activité dans le secteur des équipements industriels. Le projet met en avant la hiérarchisation de l'information, la présentation des offres et l'adaptation aux différents écrans.
-
-**HTML** · **CSS** · **JavaScript** · **Bootstrap** · **Responsive design**
-
-### 06 — Expériences UI/UX & identité visuelle
-**Des interfaces aux supports de communication**
-
-Réalisation de maquettes d'applications, d'affiches événementielles, de supports promotionnels et de chartes graphiques pour différentes activités. Cette expérience nourrit mon approche du développement : une solution doit être fonctionnelle, mais aussi compréhensible et cohérente visuellement.
-
-**Figma** · **Adobe Photoshop** · **Adobe Illustrator** · **UI/UX** · **Branding**
+### Autres réalisations
+- **HubCi** — premier projet réalisé après ma formation, autour de l'accès à l'information et aux services citoyens.
+- **Easytransfert** — réalisation de site vitrine pour un service de transfert.
+- **MEES-CI** — réalisation de site vitrine pour une entreprise d'équipements industriels.
+- **UI/UX & identité visuelle** — maquettes d'applications, supports de communication et créations graphiques.
 
 ## Stack & compétences
 
